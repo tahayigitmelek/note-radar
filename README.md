@@ -1,5 +1,8 @@
 # Note Radar
 
+> [!WARNING]
+> This project is no longer maintained and has been archived. It still works as is, but it will not get updates or fixes.
+
 Note Radar is an Obsidian plugin that automatically tracks view statistics for the notes in your vault. It helps you understand which notes you revisit most often, which notes have never been opened, and how your vault activity changes over time.
 
 ## Features
